@@ -6,6 +6,12 @@
 
 ## 🚀 Featured Projects
 
+### Automotive Sales Analysis
+* This project was developed as part of the Data Analyst Bootcamp organized by KarirNex by PT Ebiz Karisma Internasional.
+* The project focuses on analyzing automotive sales data from multiple branches and transforming raw transactional data into an interactive Power BI dashboard.
+* The dashboard provides insights into sales performance, transaction activity, product performance, payment methods, transaction status, monthly sales trends, and branch performance.
+
+🔗 View Project: [Project Link]([https://github.com/Aziz-25-TR/Healthcare-Client-Analytics-Dashboard/tree/main](https://github.com/Aziz-25-TR/Automotive-Sales-Analysis))
 
 ### 🏥 Healthcare Client Analytics Dashboard
 
