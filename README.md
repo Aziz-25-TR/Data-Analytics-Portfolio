@@ -11,7 +11,9 @@
 * The project focuses on analyzing automotive sales data from multiple branches and transforming raw transactional data into an interactive Power BI dashboard.
 * The dashboard provides insights into sales performance, transaction activity, product performance, payment methods, transaction status, monthly sales trends, and branch performance.
 
-🔗 View Project: [Project Link]([https://github.com/Aziz-25-TR/Healthcare-Client-Analytics-Dashboard/tree/main](https://github.com/Aziz-25-TR/Automotive-Sales-Analysis))
+🔗 View Project: [Project Link](https://github.com/Aziz-25-TR/Automotive-Sales-Analysis.git)
+
+---
 
 ### 🏥 Healthcare Client Analytics Dashboard
 
