@@ -56,39 +56,6 @@ Tools:
 
 ---
 
-
-### 🔗 Blockchain-Based Student Records Management System
-
-Developed a blockchain-powered system to secure academic records using SHA-256 hashing, Merkle Trees, tampering detection, audit logs, and blockchain validation. The project processes 1,500 student records and demonstrates practical applications of blockchain technology for data integrity and security.
-
-🛠️ Technologies Used
-Python
-Blockchain Concepts
-SHA-256
-Merkle Tree
-CSV Processing
-Interactive Web Interface
-
-🔗 View Project: [Project Link](https://github.com/Aziz-25-TR/wordpress-academy-website/tree/main](https://github.com/Aziz-25-TR/Blockchain-Based-Student-Records-Management-System/tree/main )
-
----
-
-
-## 🌐 WordPress Website Development  
-
-Added a WordPress website development project showcasing website setup, customization, page design, plugin management, and user experience improvements.
-
-The project demonstrates practical experience in building and managing a complete website using WordPress, including layout customization and content organization.
-
-This project highlights web development, problem-solving, and CMS management skills.
-
-Tools:
-* Wordpress
-
-🔗 View Project: [Project Link](https://github.com/Aziz-25-TR/wordpress-academy-website/tree/main)
-
----
-
 ## 🎯 Current Focus
 
 * Building advanced dashboards
